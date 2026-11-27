@@ -1,0 +1,130 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f5fb;
+    color: #20243a;
+}
+
+header {
+    background: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #6558e8;
+}
+
+#status {
+    color: #777;
+    font-size: 13px;
+}
+
+main {
+    max-width: 850px;
+    margin: auto;
+    padding: 25px;
+}
+
+.intro {
+    padding: 25px 0;
+}
+
+.intro h1 {
+    font-size: 38px;
+}
+
+.intro span {
+    color: #6558e8;
+}
+
+.intro p {
+    color: #666;
+}
+
+.connection, .board {
+    background: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000a;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background: #6558e8;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    margin: 7px 0;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5145d2;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.post {
+    background: #f4f3ff;
+    border-left: 4px solid #6558e8;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+.post p {
+    line-height: 1.5;
+}
+
+.post small {
+    color: #777;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-size: 12px;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+    main {
+        padding: 15px;
+    }
+
+    .intro h1 {
+        font-size: 30px;
+    }
+
+    header {
+        padding: 12px;
+    }
+}
